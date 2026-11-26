@@ -1,0 +1,256 @@
+.experience-section {
+    position: relative;
+    z-index: 1;
+}
+
+.experience-timeline {
+    display: flex;
+    flex-direction: column;
+    gap: 0;
+    margin-top: 3rem;
+    max-width: 900px;
+    margin-left: auto;
+    margin-right: auto;
+}
+
+.exp-card {
+    display: flex;
+    gap: 1.5rem;
+    background: var(--bg-card);
+    margin-bottom: 0;
+}
+
+.exp-card.current {
+    background: linear-gradient(135deg, rgba(79, 140, 255, 0.04), var(--bg-card));
+}
+
+/* Dot / Line */
+.exp-dot-wrap {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    flex-shrink: 0;
+    padding-top: 1.5rem;
+    padding-left: 1.5rem;
+}
+
+.exp-dot {
+    width: 44px;
+    height: 44px;
+    border-radius: 12px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    flex-shrink: 0;
+    box-shadow: 0 4px 15px rgba(0, 0, 0, 0.3);
+}
+
+.exp-line {
+    width: 2px;
+    flex: 1;
+    min-height: 2rem;
+    margin: 0.5rem 0;
+    border-radius: 1px;
+}
+
+/* Card body */
+.exp-card-body {
+    flex: 1;
+    padding: 1.5rem 1.5rem 1.5rem 0;
+}
+
+/* Header */
+.exp-header {
+    display: flex;
+    align-items: flex-start;
+    justify-content: space-between;
+    gap: 1rem;
+    margin-bottom: 1rem;
+}
+
+.exp-header-left {
+    flex: 1;
+    display: flex;
+    flex-direction: column;
+    gap: 0.4rem;
+}
+
+.exp-top-row {
+    display: flex;
+    align-items: center;
+    gap: 0.5rem;
+    flex-wrap: wrap;
+}
+
+.current-badge {
+    display: inline-flex;
+    align-items: center;
+    gap: 0.4rem;
+    padding: 0.2rem 0.6rem;
+    border-radius: 100px;
+    font-size: 0.65rem;
+    font-weight: 700;
+    text-transform: uppercase;
+    letter-spacing: 0.08em;
+    background: rgba(56, 221, 248, 0.1);
+    color: var(--accent-cyan);
+    border: 1px solid rgba(56, 221, 248, 0.3);
+    font-family: var(--font-mono);
+}
+
+.current-dot {
+    width: 6px;
+    height: 6px;
+    border-radius: 50%;
+    background: var(--accent-cyan);
+    animation: badge-pulse 1.5s ease-in-out infinite;
+}
+
+.exp-type-badge {
+    padding: 0.2rem 0.6rem;
+    border-radius: 100px;
+    font-size: 0.65rem;
+    font-weight: 600;
+    background: rgba(255, 255, 255, 0.05);
+    color: var(--text-muted);
+    border: 1px solid var(--glass-border);
+    font-family: var(--font-mono);
+    text-transform: uppercase;
+    letter-spacing: 0.05em;
+}
+
+.exp-role {
+    font-family: var(--font-outfit);
+    font-size: 1.25rem;
+    font-weight: 800;
+    letter-spacing: -0.02em;
+}
+
+.exp-meta {
+    display: flex;
+    align-items: center;
+    gap: 0.5rem;
+    flex-wrap: wrap;
+}
+
+.exp-company,
+.exp-location {
+    display: flex;
+    align-items: center;
+    gap: 0.3rem;
+    font-size: 0.875rem;
+    color: var(--text-secondary);
+    font-weight: 500;
+}
+
+.exp-company svg,
+.exp-location svg {
+    color: var(--text-muted);
+    flex-shrink: 0;
+}
+
+.exp-sep {
+    color: var(--text-muted);
+}
+
+.exp-period {
+    display: flex;
+    align-items: center;
+    gap: 0.4rem;
+    font-family: var(--font-mono);
+    font-size: 0.75rem;
+    color: var(--text-muted);
+}
+
+/* Toggle button */
+.exp-toggle {
+    width: 36px;
+    height: 36px;
+    border-radius: 10px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    color: var(--text-muted);
+    background: var(--glass-bg);
+    border: 1px solid var(--glass-border);
+    flex-shrink: 0;
+    transition: all 0.2s ease;
+}
+
+.exp-toggle:hover {
+    color: var(--text-primary);
+    border-color: rgba(79, 140, 255, 0.3);
+    background: rgba(79, 140, 255, 0.08);
+}
+
+/* Tags */
+.exp-tags {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 0.4rem;
+    margin-bottom: 1rem;
+}
+
+.exp-tag {
+    font-family: var(--font-mono);
+    font-size: 0.7rem;
+    font-weight: 600;
+    padding: 0.2rem 0.6rem;
+    border-radius: 6px;
+    border: 1px solid;
+    letter-spacing: 0.03em;
+}
+
+/* Responsibilities */
+.exp-details-wrapper {
+    overflow: hidden;
+}
+
+.exp-responsibilities {
+    display: flex;
+    flex-direction: column;
+    gap: 0.75rem;
+    padding-top: 0.75rem;
+    border-top: 1px solid var(--glass-border);
+}
+
+.exp-resp-item {
+    display: flex;
+    align-items: flex-start;
+    gap: 0.75rem;
+    font-size: 0.9rem;
+    color: var(--text-secondary);
+    line-height: 1.65;
+}
+
+.resp-bullet {
+    width: 6px;
+    height: 6px;
+    border-radius: 50%;
+    flex-shrink: 0;
+    margin-top: 0.55rem;
+}
+
+@media (max-width: 600px) {
+    .exp-dot-wrap {
+        padding-left: 1rem;
+        padding-top: 1.25rem;
+    }
+
+    .exp-card-body {
+        padding: 1.25rem 1rem 1.25rem 0;
+    }
+
+    .exp-role {
+        font-size: 1.1rem;
+    }
+
+    .exp-meta {
+        flex-direction: column;
+        gap: 0.25rem;
+    }
+
+    .exp-sep {
+        display: none;
+    }
+}
